@@ -1,0 +1,27 @@
+[
+  {
+    "column_name": "Country Name",
+    "data_type": "Text",
+    "meaning": "The official name of the country. In this dataset, the value is 'India'."
+  },
+  {
+    "column_name": "Country Code",
+    "data_type": "Text",
+    "meaning": "The official 3-letter ISO code for the country (e.g., 'IND' for India)."
+  },
+  {
+    "column_name": "Year",
+    "data_type": "Integer",
+    "meaning": "The year the data was recorded, ranging from 2001 to 2020."
+  },
+  {
+    "column_name": "Primary School Enrollment",
+    "data_type": "Integer",
+    "meaning": "The total number of pupils enrolled in primary education for that year."
+  },
+  {
+    "column_name": "GDP Per Capita",
+    "data_type": "Float",
+    "meaning": "The Gross Domestic Product per capita in current US dollars for that year."
+  }
+]
